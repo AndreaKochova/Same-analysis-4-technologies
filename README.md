@@ -1,16 +1,14 @@
 # Bike Sharing Analytics — One Dataset, Four Technologies
 
-**Status:** In Progress
+**Status:** Completed
 
 **Tech Stack:** Python (pandas, Matplotlib) | R (dplyr, ggplot2) | Excel VBA | Power BI (Power Query, DAX)
 
 ## Overview
 
-This project explores how the same data analytics problem can be solved using four different technologies.
+This project demonstrates how the same data analytics problem can be solved independently using four different technologies.
 
-Using the UCI Bike Sharing Dataset, the goal is to independently implement equivalent analytical workflows in Python, R, Excel VBA, and Power BI, and compare their outputs to evaluate numerical consistency and reproducibility.
-
-The analysis focuses on identifying bike rental demand patterns across hours, working-day categories, weather conditions, and months.
+Using the UCI Bike Sharing Dataset, the project analyzes rental demand across hours, working-day categories, weather conditions, and months. The main objective was to reproduce equivalent analytical results across different tools and verify their numerical consistency.
 
 ## Project Objectives
 
@@ -35,6 +33,32 @@ Each technology independently processes the original dataset and produces the sa
 
 The results will be compared programmatically to identify discrepancies and verify analytical consistency.
 
+## Cross-Technology Validation
+
+All **20 output files** were compared, with Python serving as the reference implementation.
+
+All **15 cross-tool comparisons passed**, with a maximum numerical difference of approximately **4.83 × 10⁻¹³**, attributable to floating-point precision.
+
+This confirms numerical consistency across the implementations for the defined analytical metrics.
+
+## Key Findings
+
+- **Peak demand:** 17:00 had the highest average rental demand, approximately 461 rentals per recorded hour.
+- **Working days:** Average hourly rentals were approximately 6.5% higher on working days than on weekends or holidays.
+- **Weather:** Less favorable weather categories were associated with lower average rental activity.
+- **Annual growth:** Total recorded rentals increased by approximately 64.9% from 2011 to 2012.
+
+These findings describe observed associations rather than causal effects. See also `report\report.md`
+## Project Files
+
+- `python/` - pandas analysis and Matplotlib visualizations
+- `r/` - dplyr analysis and ggplot2 visualizations
+- `excel_vba/` - spreadsheet automation source
+- `powerBI/` - interactive Power BI report with DAX measures
+- `results/` - CSV outputs and generated charts
+- `report\report.md` - concise analytical report with methodology, results, and interpretation
+
+
 ## Dataset
 
 **Source:** UCI Machine Learning Repository — Bike Sharing Dataset
@@ -44,19 +68,6 @@ The results will be compared programmatically to identify discrepancies and veri
 **Link:** https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset
 
 The dataset contains 17,379 recorded hourly observations from 2011–2012, including timestamps, rental counts, weather information, and working-day indicators.
-
-## Current Status
-
-The project is under active development. Individual implementations are being prepared and tested. Cross-technology validation, final dashboards, and analytical findings will be documented as they are completed.
-
-## Expected Deliverables
-
-- Reproducible Python notebook and R script
-- Excel workbook with VBA reporting automation
-- Interactive Power BI dashboard
-- Standardized CSV outputs for each implementation
-- Cross-technology comparison and validation
-- Documented analytical findings and visualizations
 
 ## Key Principle
 
